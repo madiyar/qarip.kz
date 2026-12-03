@@ -1,0 +1,19 @@
+{
+  "name": "Ysabeau Office",
+  "archive": "Ysabeau_Office.zip",
+  "designers": [
+    "christian-thalmann"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "free",
+    "variable",
+    "latin"
+  ],
+  "our": false,
+  "description": "Ysabeau Office — іскерлік құжаттар мен кеңсе жұмысына арналған талғампаз кесілген қаріп (Sans Serif)\n\nІскерлік хат-хабарларға, есептерге, презентацияларға және корпоративті веб-жобаларға мінсіз үйлесетін Ysabeau Office қаріпін сайттан тегін жүктеп алыңыз. Швейцариялық қаріпкер Christian Thalmann (Catharsis Fonts) әзірлеген бұл гарнитура Ysabeau отбасының арнайы кеңселік нұсқасы. Мұнда OpenType функцияларын қолдамайтын бағдарламалар үшін де кестелік (біркелкі) сандар, көлденең дефистер және жинақы «Q» таңбасы әдепкі қалпында қосылған. Кириллица мен латын әліпбиін толық қолдайтын бұл қаріп SIL Open Font License v1.1 ашық лицензиясымен ұсынылады.",
+  "descriptionRu": "Ysabeau Office — функциональный гротеск для деловой документации, таблиц и презентаций\n\nИщете строгий, но эстетичный шрифт без засечек для рабочих документов, отчётов и интерфейсов? Скачайте Ysabeau Office — специализированную модификацию семейства Ysabeau от швейцарского дизайнера Кристиана Тальманна (Christian Thalmann). В этой версии по умолчанию активированы табличные моноширинные цифры, горизонтальные дефисы и сдержанная форма прописной «Q», что делает шрифт максимально удобным в офисных пакетах без расширенной поддержки OpenType. Гарнитура поддерживает кириллицу и распространяется бесплатно по лицензии SIL Open Font License v1.1.",
+  "descriptionEn": "Ysabeau Office — Practical and Refined Sans-Serif Typeface for Business and Office Documents\n\nUpgrade your corporate documents, spreadsheets, presentations, and digital layouts by downloading Ysabeau Office, a dedicated spin-off of the Ysabeau family designed by Christian Thalmann (Catharsis Fonts). Engineered for environments without advanced OpenType support, this cut enables tabular lining figures, horizontal hyphens, and restrained ‘Q’ forms by default—ensuring clean alignment and effortless readability in everyday office workflows. Released under the SIL Open Font License v1.1 with full Cyrillic and Latin support, it is completely free for personal and commercial use.",
+  "addedDate": "2026-12-03"
+}

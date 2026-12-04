@@ -1,0 +1,17 @@
+{
+  "name": "Stefans Uhr",
+  "archive": "stefans_uhr.zip",
+  "designers": [
+    "peter-wiegel"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "free"
+  ],
+  "our": false,
+  "description": "Stefans Uhr — Петер Вигель мен Typografie.info қауымдастығының бастамасымен жасалған, енгізілген уақыт мәндерін автоматты түрде аналогты сағат циферблаттарына айналдыратын бірегей OpenType лигатуралық қаріп (Dingbat/Symbol Typeface)\n\nИнтерфейстерге, дизайн жобаларына, постерлерге, инфографикаға және уақытты символдық түрде көрсету қажет креативті макеттерге ерекше әрі функционалды шешім сыйлайтын Stefans Uhr қаріпін сайттан тегін жүктеп алыңыз. Бастапқыда Typografie.info форумындағы талқылау нәтижесінде туындаған бұл жоба 5 минуттық қадаммен тәуліктің барлық уақытын (hh:mm немесе h:mm форматында) нақты сағат стрелкалары арқылы бейнелейтін 144 түрлі циферблат кескінін қамтиды. Қаріп тек OpenType лигатураларын қолдайтын бағдарламаларда ғана жұмыс істейді. Жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Stefans Uhr — уникальный OpenType-шрифт от Петера Вигеля и сообщества Typografie.info, автоматически преобразующий цифровой ввод времени в аналоговые циферблаты (Dingbat/Symbol Typeface)\n\nИщете оригинальный, функциональный и необычный шрифт для интерфейсов, инфографики, плакатов, учебных материалов или креативных дизайн-проектов, где требуется наглядно показать время? Скачайте Stefans Uhr — результат совместного творческого проекта с форумом Typografie.info. Гарнитура создана для того, чтобы заменять стандартный ввод времени в формате hh:mm или h:mm (с шагом в 5 минут) на точные графические изображения циферблатов со стрелками (всего проработано 144 варианта отображения). Важное условие: шрифт работает только в программах, поддерживающих OpenType-лигатуры. Распространяется бесплатно для личного и коммерческого использования.",
+  "descriptionEn": "Stefans Uhr — Unique OpenType Symbol Typeface by Peter Wiegel and the Typografie.info Community That Automatically Converts Digital Time Text into Analogue Clock Faces\n\nBring interactive visual flair, clear graphic representations of time, and unique symbolic detailing to your UI designs, infographics, posters, and creative layouts by downloading Stefans Uhr. Born from a collaborative community discussion on the Typografie.info forum, this specialized font converts standard time inputs in hh:mm or h:mm formats (at 5-minute intervals) into precise analogue clock face illustrations featuring 144 unique time variations. Please note: This font requires software that supports OpenType ligatures to function properly. Completely free for personal and commercial use.",
+  "addedDate": "2026-12-04"
+}

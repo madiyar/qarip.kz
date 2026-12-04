@@ -1,0 +1,19 @@
+{
+  "name": "Unageo",
+  "archive": "Unageo.zip",
+  "designers": [
+    "richard-sepši"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "free",
+    "latin",
+    "variable"
+  ],
+  "our": false,
+  "description": "Unageo — салмағы мен көлбеу бұрышы өзгермелі (variable), цифрлық орта мен баспаға бірдей бейімделген таза да минималистік геометриялық қаріп (Variable Sans-Serif Typeface)\n\nИнтерфейстерге, заманауи веб-жобаларға, постерлерге, бренд стиліне және таза геотриялық эстетиканы талап ететін тақырыптарға мінсіз оқылымдылық сыйлайтын Unageo қаріпін сайттан тегін жүктеп алыңыз. Ричард Сепши (RichardSepsi) жасаған бұл гарнитура латын әліпбиімен қатар кириллица мен грек жазуын толық қолдайды. Кириллица бөлігі оқылымдылығын арттыру үшін дөңгелек пішіндер мен әріп биіктіктері ажыратылған болгар стилінде жасалған, ал `ss01` және `ss02` стилистикалық жиынтықтары арқылы шығыс славян кириллицасының формаларына (к, ю, ж, в, з, д) ауысуға болады. SIL Open Font License (OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға толығымен тегін.",
+  "descriptionRu": "Unageo — чистый и минималистичный геометрический шрифт с переменным весом и поддержкой вариативных осей (Variable Sans-Serif Typeface)\n\nИщете современный, технологичный и универсальный шрифт с отличной читаемостью для веб-интерфейсов, мобильных приложений, плакатов, брендинга или печатных изданий? Скачайте Unageo — проект Ричарда Сепши (RichardSepsi), разработанный с акцентом на правильные геометрические формы и почти равномерную толщину штрихов. Помимо латиницы, гарнитура поддерживает греческий алфавит и кириллицу, выполненную в болгарском стиле для максимального удобства чтения, а специальные стилистические сеты (`ss01` и `ss02`) позволяют переключаться на альтернативные восточнославянские формы букв (к, ю, ж, в, з, д). Проект распространяется по свободной лицензии SIL Open Font License (OFL) и абсолютно бесплатен для личного и коммерческого использования.",
+  "descriptionEn": "Unageo — Clean and Minimalist Geometric Variable Sans-Serif Typeface Designed for Digital and Print Environments\n\nBring a modern, harmonious, and highly legible geometric aesthetic to your UI designs, web projects, posters, branding, and editorial layouts by downloading Unageo. Created by Richard Sepsi, this typeface utilizes precise geometric shapes with near-uniform stroke weights across all variations, supporting Latin, Greek, and Cyrillic scripts. The Cyrillic character set features a distinct Bulgarian style with rounded shapes and varied letter heights for enhanced readability, alongside built-in stylistic sets (`ss01` and `ss02`) to toggle alternative Eastern Cyrillic forms (such as к, ю, ж, в, з, and д). Licensed under the SIL Open Font License (OFL), it is completely free for personal and commercial use.",
+  "addedDate": "2026-12-04"
+}

@@ -6,7 +6,7 @@ commercial: true
 modification: true
 distribution: true
 attribution: false
-visible: false
+visible: true
 ---
 
 Version 3, 29 June 2007

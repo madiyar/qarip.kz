@@ -1,0 +1,20 @@
+{
+  "name": "Open Runde",
+  "archive": "OpenRunde-1.0.1.zip",
+  "designers": [
+    "laurids-kern",
+    "rasmus-andersson"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "free"
+  ],
+  "our": false,
+  "description": "Open Runde — Расмус Андерссонның (Rasmus Andersson) әйгілі Inter шрифтіне негізделген жұмсақ әрі дөңгеленген қаріп (Rounded Sans-Serif Typeface)\n\nЗаманауи UI/UX дизайнға, қосымшаларға, тақырыптарға, постерлерге және таза да достық атмосфераны қажет ететін интерфейстерге жұмсақ геометриялық эстетика сыйлайтын Open Runde қаріпін сайттан тегін жүктеп алыңыз. Лауридс Керн (Laurids Kern) әзірлеген бұл гарнитура бастапқыда автордың Superchat қолданбасында Apple жүйесіндегі SF Pro Rounded шрифтіне балама ретінде жасалып, кейіннен ашық бастапқы код ретінде ұсынылған (бастапқы атауы — Inter Soft). Glyphs Mini бағдарламасының автоматты дөңгелендіру құралы арқылы жасалған бұл шрифт 4 түрлі салмақта қолжетімді: Regular (400), Medium (500), Semi Bold (600) және Bold (700). SIL Open Font License (OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға толығымен тегін.",
+  "descriptionRu": "Open Runde — мягкий округленный вариант знаменитого шрифта Inter от Расмуса Андерссона (Rounded Sans-Serif Typeface)\n\nИщете современный, дружелюбный и чистый геометрический шрифт с мягкими скруглениями углов для UI/UX дизайна, мобильных приложений, интерфейсов или брендинга? Скачайте Open Runde — проект Лауридса Керна (Laurids Kern), изначально созданный как альтернатива SF Pro Rounded для приложения Superchat (изначально носивший название Inter Soft). Скругления в шрифте получены с помощью инструментов Glyphs Mini, гарнитура доступна в 4 начертаниях: Regular (400), Medium (500), Semi Bold (600) и Bold (700). Проект распространяется по свободной лицензии SIL Open Font License (OFL) и абсолютно бесплатен для личного и коммерческого использования.",
+  "descriptionEn": "Open Runde — A Soft, Rounded Sans-Serif Variant of Rasmus Andersson’s Inter Typeface\n\nBring a clean, friendly, and approachable geometric aesthetic to your UI/UX designs, mobile applications, headlines, and digital interfaces by downloading Open Runde. Created by Laurids Kern, this typeface originated as an alternative to SF Pro Rounded for the Superchat app under the initial working title Inter Soft. Generated utilizing the rounding tools in Glyphs Mini, Open Runde is available in 4 distinct weights: Regular (400), Medium (500), Semi Bold (600), and Bold (700). Licensed under the SIL Open Font License (OFL), it is completely free for personal and commercial use.",
+  "addedDate": "2026-12-04",
+  "releaseDate": "2023-07-26",
+  "updatedDate": "2023-07-28"
+}

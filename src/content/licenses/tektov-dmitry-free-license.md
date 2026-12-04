@@ -4,7 +4,7 @@ description: Лицензия шрифттерді жеке және комме�
 url: https://tektovdmitry.ru/besplatnaya-litsenziya
 commercial: true
 modification: false
-distribution: false
+distribution: true
 attribution: false
 visible: false
 ---

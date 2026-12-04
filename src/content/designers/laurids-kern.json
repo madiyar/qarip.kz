@@ -1,0 +1,9 @@
+{
+  "name": "Laurids Kern",
+  "bio": "Лауридс Керн (Laurids Kern) — Австрияның Вена қаласында тұратын бағдарламашы, қаріп әуесқойы және Margelo командасының мүшесі. Ол әсіресе танымал Inter қаріп семействосының жұмсақ, дөңгеленген пішінді нұсқасы болып табылатын «open-runde» жобасының авторы ретінде кеңінен танымал. Оның GitHub портфолиосында сонымен қатар React Native мен Expo платформаларына арналған утилиталар, интерфейс компоненттері және әр түрлі цифрлық инструменттер бар.",
+  "bioRu": "Лауридс Керн (Laurids Kern) — австрийский разработчик и софтверный инженер из Вены, участник команды Margelo. Он активно участвует в open-source сообществе и получил известность благодаря созданию проекта «open-runde» — вариации популярного шрифта Inter с мягкими, округлыми формами глифов. В его портфолио на GitHub также входят инструменты и плагины для мобильной разработки на React Native и экосистемы Expo.",
+  "bioEn": "Laurids Kern is a software engineer and open-source contributor based in Vienna, Austria, and a team member at Margelo. He is widely recognized in the developer and typography community for creating open-runde, a soft, rounded variant of the popular Inter typeface family. His broader GitHub portfolio features utility packages, Expo config plugins, and tools tailored for React Native development.",
+  "links": {
+    "website": "https://github.com/lauridskern"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Akt",
+  "archive": "Akt.zip",
+  "designers": [
+    "dmitry-grenev"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "free",
+    "variable",
+    "latin"
+  ],
+  "purposes": [
+    "body",
+    "headings",
+    "logo",
+    "screen"
+  ],
+  "our": false,
+  "description": "Akt — Дима Гренев әзірлеген заманауи пайдаланушы интерфейстері мен дизайн-жүйелерге арналған 1800-ден астам глифі бар вариативті кесілген қаріп (Variable Sans-Serif Typeface)\n\nUI/UX дизайнға, веб-қосымшаларға, дизайн-жүйелерге, бренд стиліне және заманауи цифрлық өнімдерге жоғары айқындық пен құрылымдық дәлдік сыйлайтын Akt қаріпін сайттан тегін жүктеп алыңыз. Дима Гренев (Dima Grenev) жасаған бұл гарнитура Thin-нен Black-қа дейінгі 9 салмақты қамтиды (100–900) және барлық салмақта таңба енінің біркелкілігін (uniwidth) сақтайды, бұл интерфейс элементтерінің ауысуынсыз мәтін қалыңдығын еркін өзгертуге мүмкіндік береді. Сонымен қатар бас әріптер жол биіктігінің ортасына дәл тураланып, белгішелермен (иконкалармен) мінсіз үйлеседі. 1800-ден астам глифтен тұратын қаріп кеңейтілген латын, кеңейтілген кириллица, грек әліпбиі және базалық IPA белгілері арқылы 400-ден астам тілді қолдайды. SIL Open Font License 1.1 (OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға толығымен тегін.",
+  "descriptionRu": "Akt — современный вариативный гротеск от Димы Гренева на 1800+ глифов, созданный специально для пользовательских интерфейсов и дизайн-систем (Variable Sans-Serif Typeface)\n\nИщете технологичный, четкий и предсказуемый шрифт для UI/UX дизайна, веб-приложений, дизайн-систем и цифрового брендинга? Скачайте Akt — проект дизайнера Димы Гренева (Dima Grenev), разработанный с фокусом на интерфейсы. Гарнитура включает 9 весов от Thin до Black и обладает единой шириной знаков во всех начертаниях (uniwidth), благодаря чему изменение насыщенности текста (например, при переключении на темную тему) не нарушает верстку и ширину UI-компонентов. Прописные буквы вертикально отцентрированы по высоте строки для идеального выравнивания с иконками. Набор из более чем 1800 глифов охватывает расширенную латиницу, расширенную кириллицу, греческий алфавит и базовую фонетическую транскрипцию IPA, обеспечивая поддержку свыше 400 языков. Шрифт распространяется под свободной лицензией SIL Open Font License 1.1 (OFL) и абсолютно бесплатен для личного и коммерческого использования.",
+  "descriptionEn": "Akt — Modern Interface-First Variable Sans-Serif Typeface by Dima Grenev Featuring 1,800+ Glyphs and Uniwidth Precision\n\nBring crisp clarity, structural consistency, and modern geometric precision to your UI/UX designs, design systems, web applications, and branding projects by downloading Akt. Designed by Dima Grenev, this contemporary grotesque spans 9 weights from Thin to Black while maintaining unified glyph widths across every weight—allowing seamless weight adjustments for dark themes or interactive states without shifting layout or UI-element dimensions. Capitals are vertically centered within the line height for harmonious icon alignment, while horizontally calibrated terminals ensure visual balance. Boasting over 1,800 glyphs, it supports 400+ languages across Extended Latin, Extended Cyrillic, Greek, and basic IPA scripts. Licensed under the SIL Open Font License 1.1 (OFL), it is completely free for personal and commercial use.",
+  "addedDate": "2026-12-05",
+  "releaseDate": "2025-01-01",
+  "updatedDate": "2026-04-08"
+}

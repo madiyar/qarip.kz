@@ -1,0 +1,21 @@
+{
+  "name": "Margariney Words Cyr",
+  "archive": "margarineywords cyr.zip",
+  "designers": [
+    "abay-emes",
+    "sharky"
+  ],
+  "category": "handwritten",
+  "license": "unlicense",
+  "tags": [
+    "free",
+    "script"
+  ],
+  "our": false,
+  "description": "Margariney Words — комикстер мен диалог бұлттарына арналған, OpenType ауыстыру кестелері қолданылатын ерекше әрі стилизацияланған комикстік қаріп (Comic Display Typeface)\n\nКомикстерге, манга беттеріне, күлкілі диалогтарға, постерлерге және шығармашылық жобаларға шынайы қолдан жазылған комикс атмосферасын сыйлайтын Margariney Words қаріпін сайттан тегін жүктеп алыңыз. Sharky әзірлеген бұл гарнитура таза Regular стилінде ұсынылған және қолмен жазылған комикс леттерингінің табиғи ырғағын дәл береді. Қаріп OpenType ауыстыру кестелері арқылы латын тіліндегі «I» әрпінің тиісті түрін (көлденең сызықшалары бар немесе жоқ) мәтін контекстіне қарай автоматты түрде реттеп отырады. Жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Margariney Words — стилизованный комиксовый шрифт с поддержкой OpenType-подстановок для диалоговых баблов и рисованных историй (Comic Display Typeface)\n\nИщете аутентичный, выразительный и живой шрифт для комиксов, манги, разговорных облачков, постеров или креативных иллюстраций? Скачайте Margariney Words — проект автора Sharky, созданный специально для имитации ручного леттеринга в комиксах. Гарнитура представлена в лаконичном начертании Regular и обладает встроенными таблицами подстановок OpenType, которые автоматически выбирают правильный вариант латинской буквы «I» (с засечками-перекладинами или без них в зависимости от контекста). Шрифт распространяется бесплатно для личного и коммерческого использования.",
+  "descriptionEn": "Margariney Words — Stylized Comic Book Display Typeface Featuring OpenType Substitution Tables for Dialogue Bubbles and Lettering\n\nBring an authentic, hand-lettered comic book aesthetic and expressive character to your graphic novels, manga layouts, speech bubbles, posters, and creative projects by downloading Margariney Words. Created by Sharky, this typeface comes in a clean Regular weight and utilizes OpenType substitution tables to automatically place the appropriate form of the letter \"I\"—with or without crossbars—depending on surrounding context. Completely free for personal and commercial use.",
+  "addedDate": "2026-12-05",
+  "releaseDate": "2021-08-01",
+  "updatedDate": "2021-08-06"
+}

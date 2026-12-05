@@ -1,0 +1,18 @@
+{
+  "name": "Itim Cyrillic KZ",
+  "archive": "Itim Cyrillic KZ.zip",
+  "designers": [
+    "abay-emes",
+    "denis-ignatov"
+  ],
+  "category": "handwritten",
+  "license": "ofl",
+  "tags": [
+    "free"
+  ],
+  "our": false,
+  "description": "Itim Cyrillic KZ — танымал тайландтық Cadson Demak студиясы әзірлеген Itim қолжазба қарпінің кириллица және қазақ әліпбиіне арнайы бейімделген нұсқасы. Түпнұсқа гарнитураның жұмсақ, доғал сызықтары мен жеңіл оқылу ерекшелігін толық сақтай отырып, бұл кеңейтілген релиз қазақ тілінің барлық төл дыбыстары мен арнайы таңбаларын (Ә, Ғ, Қ, Ң, Ө, Ұ, Ү, Һ, І) дәл үйлесімділікпен қамтиды. Жоба білім беру материалдарында, балаларға арналған басылымдарда және заманауи цифрлық интерфейстерде сапалы қазақша типографиканы қолдануға мүмкіндік береді.",
+  "descriptionRu": "Itim Cyrillic KZ — специальная локализованная версия популярного рукописного шрифта Itim от таиландской студии Cadson Demak, дополненная поддержкой кириллицы и казахского алфавита. Полностью сохраняя дружелюбную пластику, округлые окончания штрихов и высокую читаемость оригинальной гарнитуры, данная адаптация включает все специфические буквы казахской письменности (Ә, Ғ, Қ, Ң, Ө, Ұ, Ү, Һ, І), гармонично вписанные в общую ритмику знаков. Шрифт отлично подходит для веб-интерфейсов, образовательных платформ, детской литературы и креативных проектов.",
+  "descriptionEn": "Itim Cyrillic KZ is a localized adaptation of the popular open-source handwriting typeface Itim—originally designed by the Thai foundry Cadson Demak—extended with comprehensive Cyrillic and Kazakh script support. Faithfully preserving the friendly, organic curves, rounded terminals, and high legibility of the original design, this release integrates all unique Kazakh characters (Ә, Ғ, Қ, Ң, Ө, Ұ, Ү, Һ, І) with consistent stroke weight and rhythm. It serves as a versatile typographic tool for educational resources, digital interfaces, children's publications, and creative branding.",
+  "addedDate": "2026-12-05"
+}

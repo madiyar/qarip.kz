@@ -1,0 +1,18 @@
+{
+  "name": "Aukera Cyrillic",
+  "archive": "aukera.zip",
+  "designers": [
+    "alexandre-créquer",
+    "denis-ignatov"
+  ],
+  "category": "display",
+  "license": "alexandre-créquer-eula",
+  "tags": [
+    "free"
+  ],
+  "our": false,
+  "description": "Aukera — Александр Крекер (Alexandre Crequer) әзірлеген бас әріптер мен кіші әріптерді біріктіретін (unicase), Y2K мен рейв-мәдениет эстетикасынан шабыт алған 240 глифті футуристік модульдік акцидентті қаріп (Modular Display Typeface)\n\nМузыкалық постерлерге, мұқабаларға, UI/UX интерфейстерге, киберпанк және Y2K стиліндегі бренд жобаларына батыл әрі заманауи визуалды екпін беретін Aukera қаріпін сайттан тегін жүктеп алыңыз. Автор Александр Крекер (Alexandre Crequer) жасаған бұл эксперименталды гарнитура дөңгеленген бұрыштары бар геометриялық модульдік құрылымымен және бас әріп пен кіші әріптерді біріктіретін ерекше unicase форматымен көзге түседі (тек латын әліпбиін қолдайды, кириллица қарастырылмаған). 240 глифтен тұратын қаріп ашық бастапқы кодты лицензия бойынша жеке және коммерциялық мақсатта қолдануға толығымен тегін.",
+  "descriptionRu": "Aukera — футуристический модульный шрифт в стиле Y2K и рейв-эстетики с уникальной конструкцией unicase на 240 глифов от Александра Крекера (Modular Display Typeface)\n\nИщете дерзкий, технологичный и запоминающийся акцидентный шрифт для музыкальных афиш, обложек альбомов, UI/UX дизайна, мерча или брендинга в стиле Y2K? Скачайте Aukera — бесплатный open-source проект дизайнера Александра Крекера (Alexandre Crequer). Гарнитура построена по модульному принципу со скругленными углами, плавными перетеканиями штрихов и смешением прописных и строчных форм (unicase), что придает набору живой футуристический ритм. Набор из 240 глифов охватывает базовую и расширенную латиницу, цифры и спецсимволы (поддержка кириллицы отсутствует). Шрифт абсолютно бесплатен для личного и коммерческого использования.",
+  "descriptionEn": "Aukera — Futuristic Y2K and Rave-Inspired Modular Unicase Display Typeface Featuring 240 Glyphs by Alexandre Crequer\n\nBring bold electronic energy, fluid geometric curves, and an unmistakable Y2K aesthetic to your music posters, album covers, UI designs, apparel, and experimental branding by downloading Aukera. Created by Alexandre Crequer as a free open-source typeface, Aukera blends uppercase and lowercase proportions into a cohesive unicase structure built from rounded modular strokes. Containing 240 glyphs across Latin scripts, numerals, and symbols (Latin-only; Cyrillic is not supported), it excels in both tight display headlines and stretched graphic compositions. Completely free for personal and commercial use.",
+  "addedDate": "2026-12-05"
+}

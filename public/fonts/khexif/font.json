@@ -1,0 +1,21 @@
+{
+  "name": "Khexif",
+  "archive": "khexif.zip",
+  "designers": [
+    "macpaw",
+    "orioncactus",
+    "cristiano-sobral"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "free",
+    "variable",
+    "latin"
+  ],
+  "our": false,
+  "description": "Khexif — Кристиано Собрал (Cristiano Sobral) Fixel және Pretendard қаріптері негізінде әзірлеген, тік метрикасы түзетілген және жаңа «g» таңбасы бар кесілген әрі вариатив қаріп (Sans-Serif & Variable Typeface)\n\nВеб-интерфейстерге, қолданбаларға, редакциялық басылымдарға, презентациялар мен заманауи бренд жобаларына айқын ырғақ пен сенімді оқылымдылық сыйлайтын Khexif қаріпін сайттан тегін жүктеп алыңыз. Fixel және Pretendard гарнитураларының негізінде жетілдірілген бұл нұсқада жалпы техникалық түзетулер енгізіліп, тік метрика (vertical metrics) реттелген, жаңа «g» таңбасы жасалған және грек әліпбиінің кеңейтілген жиынтығы қосылған. Қаріп Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold және Black (барлығы 18 статикалық сызылым) нұсқаларымен қатар вариатив қаріп (VF және VF Italic) файлдарын қамтиды, сондай-ақ кириллица мен латиницаны, грек әліпбиін және сандарды қолдайды. SIL Open Font License (OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Khexif — гротеск и вариативный шрифт от Кристиано Собрала (Cristiano Sobral), созданный на базе Fixel и Pretendard с доработанной вертикальной метрикой и новым знаком «g»\n\nИщете чистый, современный и универсальный шрифт без засечек для веб-интерфейсов, мобильных приложений, редакционной верстки, презентаций или брендинга? Скачайте Khexif — гарнитуру, разработанную на основе Fixel и Pretendard с рядом общих исправлений, скорректированными вертикальными метриками, переработанной буквой «g» и импортированной поддержкой греческого и расширенного греческого алфавитов из Pretendard. Семейство включает 18 статических начертаний от Thin до Black в прямом и курсивном исполнении, а также вариативные версии (VF и VF Italic), поддерживая кириллицу и латиницу, греческий алфавит и цифры. Распространяется по свободной лицензии SIL Open Font License (OFL) для личного и коммерческого использования.",
+  "descriptionEn": "Khexif — Sans-Serif and Variable Typeface by Cristiano Sobral Developed from Fixel and Pretendard with Refined Vertical Metrics and a Redesigned ‘g’\n\nBring clean geometric-humanist clarity, balanced vertical spacing, and versatile weight options to your web interfaces, apps, editorial layouts, presentations, and brand identity by downloading Khexif. Derived from Fixel and Pretendard, this adaptation introduces general fixes, adjusted vertical metrics, a redesigned ‘g’ glyph, and imported Greek and Greek Extended support from Pretendard. Spanning 18 static styles from Thin to Black in upright and italic alongside Variable Font builds (VF and VF Italic), it supports Cyrillic and Latin scripts, Greek, and numerals. Licensed under the SIL Open Font License (OFL), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

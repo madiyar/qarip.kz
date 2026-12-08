@@ -1,0 +1,23 @@
+{
+  "name": "IBM Plex Sans",
+  "archive": "IBM_Plex_Sans.zip",
+  "designers": [
+    "mike-abbink",
+    "bold-monday"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "latin",
+    "free",
+    "variable"
+  ],
+  "purposes": [
+    "screen"
+  ],
+  "our": false,
+  "description": "IBM Plex Sans — Майк Эббинк (Mike Abbink) және Bold Monday студиясы IBM үшін әзірлеген, табиғи интонация мен техникалық айқындықты үйлестіретін кесілген және вариатив қаріп (Sans-Serif & Variable Typeface)\n\nВеб-интерфейстерге, қолданбаларға, редакциялық басылымдарға, құжаттамаларға және заманауи бренд жүйелеріне айқын оқылымдылық пен дәл типографиялық ырғақ сыйлайтын IBM Plex Sans қаріпін сайттан тегін жүктеп алыңыз. Адамның табиғи ырғағы мен инженерлік дәлдікті біріктіру мақсатында жасалған бұл гарнитура Thin-нен Bold-қа дейінгі қалыңдықтардағы тік әрі курсив сызылымдарды және вариатив қаріп (Variable Font) нұсқасын қамтиды. Қаріп кириллица мен латиницаны, грек әліпбиін, сандарды, арнайы таңбаларды және OpenType мүмкіндіктерін толық қолдайды. SIL Open Font License (OFL) лицензиясы бойынша (қаріп атауы IBM сауда белгісі ретінде қорғалған) жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "IBM Plex Sans — гротеск и вариативный шрифт от Майка Эббинка (Mike Abbink) и студии Bold Monday для IBM, объединяющий естественную пластику и техническую точность\n\nИщете четкий, сбалансированный и универсальный шрифт без засечек для веб-интерфейсов, приложений, редакционной верстки, документации или брендинга? Скачайте IBM Plex Sans — гарнитуру, созданную с расчетом на гармоничное сочетание человеческой интонации и инженерной четкости в прямых и курсивных начертаниях. Семейство включает прямые и курсивные начертания от Thin до Bold, поддерживает вариативный формат, а также охватывает кириллицу и латиницу, греческий алфавит, цифры и функции OpenType. Распространяется по свободной лицензии SIL Open Font License (OFL) для личного и коммерческого использования (название IBM Plex защищено как товарный знак).",
+  "descriptionEn": "IBM Plex Sans — Sans-Serif and Variable Typeface by Mike Abbink and Bold Monday for IBM Blending Natural Expression with Technical Precision\n\nBring crisp clarity, balanced proportions, and dependable readability to web interfaces, apps, editorial layouts, documentation, and brand systems by downloading IBM Plex Sans. Engineered to balance human rhythm with technical precision across upright and true italic styles, this family spans multiple weights from Thin to Bold alongside a Variable Font format. It supports Cyrillic and Latin scripts, Greek, numerals, symbols, and OpenType features. Licensed under the SIL Open Font License (OFL) for free personal and commercial use (with the IBM Plex name reserved as a trademark).",
+  "addedDate": "2026-12-08"
+}

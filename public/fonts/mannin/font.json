@@ -1,0 +1,20 @@
+{
+  "name": "Mannin",
+  "archive": "mannin.zip",
+  "designers": [
+    "cristiano-sobral",
+    "dalton-maag"
+  ],
+  "category": "sans",
+  "license": "ufl",
+  "tags": [
+    "free",
+    "latin",
+    "variable"
+  ],
+  "our": false,
+  "description": "Mannin — Криштиано Собрал (Cristiano Sobral) Ubuntu Sans қаріптері негізінде әзірлеген, қайта теңгерімделген қалыңдықтары мен жаңартылған «G», «f» және «t» таңбалары бар гуманистік кесілген және вариатив қаріп (Humanist Sans-Serif & Variable Typeface)\n\nВеб-интерфейстерге, қолданбаларға, редакциялық басылымдарға, презентациялар мен корпоративтік дизайнға жылы гуманистік пропорциялар мен жоғары оқылымдылық сыйлайтын Mannin қаріпін сайттан тегін жүктеп алыңыз. Атауы Ubuntu мен Canonical орналасқан Мэн аралының жергілікті атауынан алынған бұл гарнитура Ubuntu Sans қаріптерінің негізінде жетілдірілген: «G», «f» және «t» таңбаларының пішіні жаңартылып, қаріп қалыңдықтары қайта бөлінді. Қаріп Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold және Black (барлығы 18 статикалық сызылым) нұсқаларымен қатар вариатив қаріп (Variable Font) файлдарын қамтиды, сондай-ақ кириллица мен латиницаны, сандарды және лигатураларды толық қолдайды. Ubuntu Font Licence (UFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Mannin — гуманистический и вариативный гротеск от Кристиано Собрала (Cristiano Sobral), разработанный на базе шрифтов Ubuntu Sans с перераспределенными насыщенностями и обновленными знаками «G», «f» и «t»\n\nИщете дружелюбный, современный и высокочитаемый шрифт без засечек для веб-интерфейсов, мобильных приложений, редакционной верстки, презентаций или брендинга? Скачайте Mannin — гарнитуру, названную в честь острова Мэн (где базируются Ubuntu и Canonical) и созданную на основе Ubuntu Sans. В этой версии переработаны начертания букв «G», «f» и «t», оптимизировано распределение весов, а также добавлена локализованная болгарская кириллица. Семейство включает 18 статических начертаний от Thin до Black в прямом и курсивном исполнении, а также вариативные версии (VF Regular и VF Italic), поддерживая кириллицу и латиницу, цифры и лигатуры. Распространяется по свободной лицензии Ubuntu Font Licence (UFL) для личного и коммерческого использования.",
+  "descriptionEn": "Mannin — Humanist Sans-Serif and Variable Typeface by Cristiano Sobral Developed from Ubuntu Sans with Re-Distributed Weights and Refined ‘G’, ‘f’, and ‘t’ Glyphs\n\nBring approachable humanist warmth, crisp screen legibility, and versatile weight options to your web interfaces, apps, editorial layouts, presentations, and brand systems by downloading Mannin. Named after the local Manx name for the Isle of Man—home to Ubuntu and Canonical—this family builds upon Ubuntu Sans with redesigned ‘G’, ‘f’, and ‘t’ characters, re-distributed weights, and Bulgarian Cyrillic localization. Spanning 18 static styles from Thin to Black in upright and italic alongside Variable Font builds (VF Regular and VF Italic), it offers comprehensive support for Cyrillic and Latin scripts, numerals, and ligatures. Licensed under the Ubuntu Font Licence (UFL), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

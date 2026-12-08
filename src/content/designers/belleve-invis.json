@@ -1,0 +1,9 @@
+{
+  "name": "Belleve Invis",
+  "bio": "Беллев Инвис (Belleve Invis / Рэньчжи Ли, be5invis) — қытайлық бағдарламашы, қаріп технологиялары маманы және қаріпкер, бағдарламалау кодына арналған Iosevka біркеңді қаріп жүйесінің авторы. Ол параметрлік қаріп генерациялау, вариатив модельдер, мәтінді өңдеу және көптілді типография бағыттарында жұмыс істейді, сондай-ақ Iosevka Aile, Zapus Sans және Sarasa Gothic гарнитураларымен танымал. Оның еңбектері латын, кириллица, грек және КХЖ (CJK) жазу жүйелерін қолдайтын заманауи цифрлық типографияның дамуына үлес қосады.",
+  "bioRu": "Беллев Инвис (Belleve Invis / Рэньчжи Ли, be5invis) — программист, специалист по шрифтовым технологиям и шрифтовой дизайнер из Китая, создатель семейства моноширинных шрифтов для программирования Iosevka. Он занимается параметрической генерацией шрифтов, вариативными моделями, обработкой текста и многоязычной типографикой, а также известен по гарнитурам Iosevka Aile, Zapus Sans и Sarasa Gothic. Его работы развивают цифровую типографику с поддержкой латиницы, кириллицы, греческого письма и CJK.",
+  "bioEn": "Belleve Invis (Renzhi Li / be5invis) is a programmer, font technologist, and type designer from China known for creating the Iosevka monospaced programming typeface family. Focusing on parametric font generation, variation models, text processing, and multilingual typography, he has also developed Iosevka Aile, Zapus Sans, and Sarasa Gothic. His work advances digital typography supporting Latin, Cyrillic, Greek, and CJK scripts.",
+  "links": {
+    "website": "https://typeof.net/"
+  }
+}

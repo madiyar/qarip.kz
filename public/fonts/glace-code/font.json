@@ -1,0 +1,21 @@
+{
+  "name": "Glace Code",
+  "archive": "glace-code.zip",
+  "designers": [
+    "github-next",
+    "lettermatic",
+    "cristiano-sobral"
+  ],
+  "category": "monospaced",
+  "license": "ofl",
+  "tags": [
+    "latin",
+    "free",
+    "variable"
+  ],
+  "our": false,
+  "description": "Glace Code — Кристиано Собрал (Cristiano Sobral) Monaspace Neon қаріпі негізінде әзірлеген, жеті қалыңдығы, 16.3 градустық курсив бұрышы және em өлшемінің 60%-ына тең ықшам ені бар біркеңді әрі вариатив қаріп (Monospaced & Variable Typeface)\n\nКодтау орталарына, терминалдарға, кестелерге, техникалық құжаттамаға, интерфейстер мен тығыз типографиялық макеттерге айқын ырғақ пен ықшам оқылымдылық сыйлайтын Glace Code қаріпін сайттан тегін жүктеп алыңыз. Monaspace Neon гарнитурасының негізінде қайта өңделген бұл нұсқада таңба ені em өлшемінің дәл 60%-ына дейін қысқартылып, курсивтің көлбеу бұрышы 16.3 градусқа дейін арттырылған. Қаріп ExtraLight, Light, Regular, Medium, SemiBold, Bold және ExtraBold қалыңдықтарындағы тік әрі курсив сызылымдармен қатар вариатив қаріп (VF және VF Italic) нұсқаларын қамтиды, сондай-ақ кириллица мен латиницаны, сандарды және арнайы таңбаларды қолдайды. SIL Open Font License (OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Glace Code — моноширинный и вариативный шрифт от Кристиано Собрала (Cristiano Sobral), созданный на базе Monaspace Neon с семью насыщенностями, наклоном курсива 16,3° и шириной ровно 60% от кегля (em)\n\nИщете аккуратный, выразительный и компактный моноширинный шрифт для редакторов кода, терминалов, таблиц, технической документации или плотной верстки? Скачайте Glace Code — гарнитуру, переработанную на основе Monaspace Neon с уменьшенной до ровно 60% от размера em шириной знаков и увеличенным до 16,3 градуса наклоном курсива. Семейство включает прямые и курсивные начертания от ExtraLight до ExtraBold, а также вариативные версии (VF и VF Italic), поддерживая кириллицу и латиницу, цифры и специальные символы. Распространяется по свободной лицензии SIL Open Font License (OFL) для личного и коммерческого использования.",
+  "descriptionEn": "Glace Code — Monospaced and Variable Typeface by Cristiano Sobral Developed from Monaspace Neon with Seven Weights, a 16.3° Italic Angle, and Width Reduced to 60% of Em\n\nBring crisp monospaced rhythm, compact spacing, and dependable readability to code editors, terminals, tables, technical documentation, and dense layouts by downloading Glace Code. Remastered from Monaspace Neon, this adaptation reduces glyph width to exactly 60% of the em size and increases the italic angle to 16.3 degrees. Spanning upright and matching italic styles from ExtraLight to ExtraBold alongside Variable Font builds (VF and VF Italic), it supports Cyrillic and Latin scripts, numerals, and special symbols. Licensed under the SIL Open Font License (OFL), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

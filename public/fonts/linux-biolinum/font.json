@@ -1,0 +1,18 @@
+{
+  "name": "Linux Biolinum",
+  "archive": "linux_biolinum.zip",
+  "designers": [
+    "libertine-open-fonts-project"
+  ],
+  "category": "sans",
+  "license": "gnu-general-public-license",
+  "tags": [
+    "free"
+  ],
+  "our": false,
+  "description": "Linux Biolinum — Филипп Х. Полл (Philipp H. Poll) Libertine Open Fonts жобасы аясында әзірлеген, Optima гарнитурасының эстетикасынан шабыт алған гуманистік кесілген қаріп (Humanist Sans-Serif Typeface)\n\nКітаптарға, ғылыми басылымдарға, веб-интерфейстерге, презентацияларға және баспа жобаларына жылы гуманистік пропорциялар мен мінсіз оқылымдылық сыйлайтын Linux Biolinum қаріпін сайттан тегін жүктеп алыңыз. Қаріпкер Филипп Х. Полл (Philipp H. Poll) 2009 жылы әйгілі Linux Libertine кертілген қаріпіне үйлесімді жұп ретінде жасаған бұл гарнитура штрих қалыңдығының нәзік модуляциясымен және классикалық антиквалық пропорцияларымен ерекшеленеді. Қаріп Regular, Italic және Bold негізгі сызылымдарымен қатар OpenType мүмкіндіктерін (капительдер, лигатуралар, ескі стильдегі цифрлар) және кеңейтілген Юникод жиынтығын — кириллица мен латиницаны, грек әліпбиі мен арнайы таңбаларды толық қолдайды. SIL Open Font License (OFL) және GNU GPL лицензиялары бойынша жеке және коммерциялық мақсатта қолдануға толығымен тегін.",
+  "descriptionRu": "Linux Biolinum — гуманистический гротеск от Филиппа Х. Полла (Philipp H. Poll) из семейства Libertine Open Fonts, вдохновленный эстетикой гарнитуры Optima (Humanist Sans-Serif Typeface)\n\nИщете благородный, высокочитаемый и сбалансированный шрифт без засечек для книжной верстки, научных публикаций, редакционного дизайна, презентаций или веб-интерфейсов? Скачайте Linux Biolinum — гарнитуру, созданную в 2009 году дизайнером Филиппом Х. Поллом (Philipp H. Poll) в качестве идеального компаньона для антиквы Linux Libertine. Вдохновленный классическими пропорциями шрифта Optima, этот гуманистический сан-сериф обладает плавной модуляцией штрихов и открытыми формами знаков. Шрифт включает основные начертания (Regular, Italic, Bold), развитые OpenType-функции (капитель, лигатуры, минускульные цифры) и поддерживает кириллицу и латиницу, греческий алфавит и расширенный набор символов Юникода. Распространяется по свободным лицензиям SIL Open Font License (OFL) и GNU GPL для личного и коммерческого использования.",
+  "descriptionEn": "Linux Biolinum — Humanist Sans-Serif Typeface by Philipp H. Poll Designed as the Companion to Linux Libertine and Inspired by Optima\n\nBring classical elegance, warm humanist proportions, and effortless readability to your books, academic publications, editorial layouts, presentations, and digital interfaces by downloading Linux Biolinum. Created in 2009 by Philipp H. Poll as part of the Libertine Open Fonts Project, this typeface pairs subtle stroke modulation with open, organic letterforms reminiscent of Optima to harmonize seamlessly with Linux Libertine. Featuring Regular, Italic, and Bold styles alongside rich OpenType features—such as true small caps, ligatures, and old-style figures—it supports Cyrillic and Latin scripts, Greek, and an extensive Unicode character set. Licensed under both the SIL Open Font License (OFL) and GNU GPL, it is completely free for personal and commercial use.",
+  "addedDate": "2026-12-08",
+  "updatedDate": "2012-07-02"
+}

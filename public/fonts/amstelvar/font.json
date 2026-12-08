@@ -1,0 +1,18 @@
+{
+  "name": "Amstelvar",
+  "archive": "amstelvar-v1.zip",
+  "designers": [
+    "david-berlow"
+  ],
+  "category": "serif",
+  "license": "ofl",
+  "tags": [
+    "free",
+    "variable"
+  ],
+  "our": false,
+  "description": "Amstelvar — Дэвид Берлоу (David Berlow) XVI–XX ғасырлардағы Нидерланд пен Бельгия типографикасы және 1930-жылдардағы Times Roman дәстүрінен шабыт алып әзірлеген параметрлік вариатив кертілген қаріп (Parametric Variable Serif Typeface)\n\nКітаптарға, редакциялық басылымдарға, веб-жобаларға, адаптивті интерфейстерге және ірі тақырыптарға икемді типографикалық басқару мен айқын оқылымдылық сыйлайтын Amstelvar қаріпін сайттан тегін жүктеп алыңыз. Вариатив қаріптерге арналған параметрлік осьтер жүйесінің алғашқы ауқымды көрсетілімдерінің бірі ретінде жасалған бұл гарнитура қалыңдық (Weight), ендік (Width), оптикалық өлшем (Optical Size), контраст, x-биіктігі (xHeight) және кертік көлбеуі сияқты стандартты әрі параметрлік осьтер арқылы әріптердің ақ кеңістігі мен штрих пішінін дәл баптауға мүмкіндік береді. Кириллица мен латиницаны, сондай-ақ грек әліпбиі мен таңбаларды қолдайды. SIL Open Font License (OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Amstelvar — параметрический вариативный антиквенный шрифт от Дэвида Берлоу (David Berlow), вдохновленный типографикой Нидерландов и Бельгии XVI–XX веков и гарнитурой Times Roman 1930-х годов\n\nИщете гибкий, точный и высокочитаемый шрифт с засечками для книжной верстки, журналов, веб-дизайна, адаптивных интерфейсов или заголовков любого масштаба? Скачайте Amstelvar — гарнитуру, ставшую одной из первых масштабных демонстраций параметрического подхода к вариативным шрифтам. Семейство включает широкий набор стандартных и параметрических осей — включая насыщенность (Weight), ширину (Width), оптический размер (Optical Size), контраст, высоту строчных (xHeight) и наклон засечек, позволяя тонко настраивать форму штрихов и внутренние просветы знаков для набора в тексте и заголовках. Шрифт поддерживает кириллицу и латиницу, а также греческий алфавит и расширенный набор символов. Распространяется по свободной лицензии SIL Open Font License (OFL) для личного и коммерческого использования.",
+  "descriptionEn": "Amstelvar — Parametric Variable Serif Typeface by David Berlow Inspired by 16th- to 20th-Century Dutch and Belgian Type Designs and 1930s Times Roman\n\nBring flexible typographic control, nuanced optical scaling, and crisp editorial legibility to your books, publications, web layouts, responsive interfaces, and headlines by downloading Amstelvar. Developed as a showcase of parametric variable font axes, it offers standard and parametric controls—including weight, width, optical size, contrast, x-height, and serif slope—enabling fine adjustment of letterform proportions and counter spaces across both text and display settings. Supports Cyrillic and Latin scripts alongside Greek and extended symbols. Licensed under the SIL Open Font License (OFL), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

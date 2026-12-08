@@ -1,0 +1,9 @@
+{
+  "name": "GitHub Next",
+  "bio": "GitHub Next — GitHub құрамындағы зерттеушілер мен инженерлер тобы, бағдарламалық жасақтама жасаудың болашағын, жаңа құралдар мен эксперименттік прототиптерді дамытады. Команда агенттік жұмыс процестерін, кодты талдау және әзірлеу орталарын зерттеумен қатар, кодқа арналған Monaspace қаріп суперсемействосы сияқты ашық бастапқы коды бар жобаларды жасаумен танымал. Олардың жобалары техникалық типографияға, әзірлеушілер тәжірибесіне және заманауи цифрлық құралдардың дамуына бағытталған.",
+  "bioRu": "GitHub Next — исследовательская и инженерная команда в составе GitHub, которая изучает будущее разработки программного обеспечения и создает экспериментальные прототипы и инструменты. Помимо направлений, связанных с агентными рабочими процессами и средами разработки, команда известна открытыми проектами вроде шрифтового суперсемейства Monaspace для кода. Их разработки сочетают внимание к удобству работы с кодом, технической типографике и практическим инструментам для разработчиков.",
+  "bioEn": "GitHub Next is a research and engineering team at GitHub exploring the future of software development through experimental prototypes, tools, and open-source projects. Alongside work on agentic workflows and developer tooling, the team is widely known for releasing the Monaspace font superfamily for code. Their projects pair technical typography and developer ergonomics with forward-looking software engineering workflows.",
+  "links": {
+    "website": "https://githubnext.com/"
+  }
+}

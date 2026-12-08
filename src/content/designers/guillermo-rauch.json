@@ -1,0 +1,9 @@
+{
+  "name": "Guillermo Rauch",
+  "bio": "Гилермо Раух (Guillermo Rauch) — аргентиналық бағдарламалық жасақтама инженері, кәсіпкер және Vercel компаниясының бас директоры. Ол Next.js фреймворкінің, Socket.IO және Mongoose кітапханаларының, сондай-ақ ашық бастапқы коды бар жобалар мен веб-инфрақұрылым шешімдерінің авторы немесе тең авторы ретінде кеңінен танымал. Раух әзірлеушілер тәжірибесіне, веб-технологиялардың жылдамдығына және ашық экожүйелерге баса назар аудара отырып, заманауи цифрлық өнімдер мен орталардың дамуына елеулі үлес қосты.",
+  "bioRu": "Гильермо Раух (Guillermo Rauch) — аргентинский инженер-программист, предприниматель и генеральный директор компании Vercel. Он широко известен как создатель и соавтор фреймворка Next.js, библиотек Socket.IO и Mongoose, а также множества проектов с открытым исходным кодом и веб-инфраструктуры. Раух уделяет особое внимание удобству разработки, производительности веб-приложений и открытым технологиям, способствуя развитию современных цифровых платформ и сообществ.",
+  "bioEn": "Guillermo Rauch is an Argentine software engineer, entrepreneur, and CEO of Vercel. He is widely known for creating or co-authoring Next.js, Socket.IO, and Mongoose, alongside numerous open-source tools and web infrastructure projects. Focusing on developer experience, web performance, and open ecosystems, Rauch has helped shape modern digital platforms and tools for builders worldwide.",
+  "links": {
+    "website": "https://rauchg.com/"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Geist",
+  "archive": "Geist.zip",
+  "designers": [
+    "andrés-briganti",
+    "mateo-zaragoza",
+    "guillermo-rauch",
+    "evil-rabbit",
+    "josé-rago",
+    "facundo-santana"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "latin",
+    "free",
+    "variable"
+  ],
+  "purposes": [
+    "headings",
+    "body",
+    "logo",
+    "screen"
+  ],
+  "our": false,
+  "description": "Geist — Vercel компаниясы швейцариялық дизайн дәстүрі мен минимализм қағидаттарына сүйеніп әзірлеген, дәлдік пен айқын оқылымдылықты үйлестіретін кесілген және вариатив қаріп (Sans-Serif & Variable Typeface)\n\nВеб-интерфейстерге, мобильді қосымшаларға, тақырыптарға, құжаттамаға және заманауи бренд жүйелеріне айқын ырғақ пен жоғары оқылымдылық сыйлайтын Geist қарпін сайттан тегін жүктеп алыңыз. Әзірлеушілер мен дизайнерлерге арналып жасалған бұл гарнитура Thin-нен Ultra Black-ке дейінгі тоғыз қалыңдықтағы тік және курсив сызылымдарды, сондай-ақ вариатив қаріп нұсқасын қамтиды. Қаріп кириллица мен латиницаны, стильдік жиынтықтарды, сандар мен арнайы таңбаларды толық қолдайды. SIL Open Font License (OFL 1.1) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Geist — гротеск и вариативный шрифт от Vercel, вдохновленный швейцарским дизайном и принципами минимализма, сочетающий точность и высокую читаемость\n\nИщете лаконичный, строгий и технологичный шрифт без засечек для веб-интерфейсов, мобильных приложений, заголовков, документации или брендинга? Скачайте Geist — гарнитуру, созданную для разработчиков и дизайнеров и охватывающую девять насыщенностей от Thin до Ultra Black в прямых и курсивных начертаниях, а также вариативный формат. Шрифт поддерживает кириллицу и латиницу, стилистические наборы, цифры и специальные символы. Распространяется по свободной лицензии SIL Open Font License (OFL 1.1) для личного и коммерческого использования.",
+  "descriptionEn": "Geist — Sans-Serif and Variable Typeface by Vercel Inspired by Swiss Design Principles with Minimalist Precision and Crisp Readability\n\nBring clean geometry, clear hierarchy, and dependable legibility to web interfaces, mobile apps, headlines, documentation, and brand systems by downloading Geist. Created for developers and designers, this typeface spans nine weights from Thin to Ultra Black in upright and italic styles alongside a variable font build. It supports Cyrillic and Latin scripts, stylistic sets, numerals, and special symbols. Licensed under the SIL Open Font License (OFL 1.1), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

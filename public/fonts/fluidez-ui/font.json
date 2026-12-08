@@ -1,0 +1,21 @@
+{
+  "name": "Fluidez UI",
+  "archive": "fluidez-ui.zip",
+  "designers": [
+    "google",
+    "steve-matteson",
+    "cristiano-sobral"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "latin",
+    "free",
+    "variable"
+  ],
+  "our": false,
+  "description": "Fluidez UI — Кристиано Собрал (Cristiano Sobral) Google Sans қаріпі негізінде әзірлеген, 18 оптикалық өлшеміне негізделген, мультиплекстелген пропорциялары және ұзартылған жоғарғы шығыңқы элементтері бар кесілген әрі вариатив қаріп (Sans-Serif & Variable Typeface)\n\nВеб-интерфейстерге, мобильді қосымшаларға, дизайн-жүйелерге, тақырыптар мен заманауи цифрлық жобаларға айқын оқылымдылық пен теңдестірілген ырғақ сыйлайтын Fluidez UI қаріпін сайттан тегін жүктеп алыңыз. Google Sans гарнитурасының 18 оптикалық өлшемі негізінде жетілдірілген бұл нұсқада жоғарғы шығыңқы элементтер (ascender) сәл ұзартылған, қалыңдық пен көлбеулік осьтері бойынша таңба ені сақталатын мультиплекстеу (multiplexed) енгізілген және тек кириллица, латиница мен грек әліпбиі қалдырылған. Қаріп Light, Regular, Medium, SemiBold, Bold, ExtraBold және Black қалыңдықтарындағы тік әрі курсив сызылымдармен қатар вариатив қаріп (VF және VF Italic) нұсқаларын қамтиды. SIL Open Font License (OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Fluidez UI — гротеск и вариативный шрифт от Кристиано Собрала (Cristiano Sobral), созданный на базе Google Sans с оптическим размером 18, мультиплексированием по насыщенности и наклону и слегка увеличенными верхними выносными элементами\n\nИщете четкий, современный и сбалансированный шрифт без засечек для веб-интерфейсов, мобильных приложений, дизайн-систем, заголовков или брендинга? Скачайте Fluidez UI — гарнитуру, разработанную на основе Google Sans в оптическом размере 18 со слегка увеличенными верхними выносными элементами, мультиплексированием по весу и наклону (сохранением ширины знаков при смене начертания) и оптимизированным набором знаков для кириллицы, латиницы и греческого алфавита. Семейство охватывает семь насыщенностей от Light до Black в прямых и курсивных начертаниях, включает вариативные версии (VF и VF Italic) и поддерживает кириллицу и латиницу, греческий алфавит и цифры. Распространяется по свободной лицензии SIL Open Font License (OFL) для личного и коммерческого использования.",
+  "descriptionEn": "Fluidez UI — Sans-Serif and Variable Typeface by Cristiano Sobral Developed from Google Sans at Optical Size 18, Multiplexed Across Weight and Posture with Slightly Increased Ascenders\n\nBring crisp interface clarity, consistent layout metrics, and dependable readability to web apps, mobile interfaces, design systems, headlines, and digital products by downloading Fluidez UI. Instanced from optical size 18 of Google Sans, this adaptation features slightly taller ascenders, full multiplexing across both weight and posture to prevent layout shifts, and a focused character set covering Cyrillic, Latin, and Greek scripts. Spanning seven weights from Light to Black in upright and italic styles alongside Variable Font builds (VF and VF Italic), it supports Cyrillic and Latin scripts, Greek, and numerals. Licensed under the SIL Open Font License (OFL), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

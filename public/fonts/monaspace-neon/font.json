@@ -1,0 +1,20 @@
+{
+  "name": "Monaspace Neon",
+  "archive": "Monaspace Neon.zip",
+  "designers": [
+    "github-next",
+    "lettermatic"
+  ],
+  "category": "monospaced",
+  "license": "ofl",
+  "tags": [
+    "latin",
+    "free",
+    "variable"
+  ],
+  "our": false,
+  "description": "Monaspace Neon — GitHub Next және Lettermatic студиясы бірлесіп әзірлеген Monaspace супергарнитурасы құрамындағы, текстураны теңестіру (texture healing) технологиясы және үш вариатив осі бар неогротеск біркеңді қаріп (Neo-Grotesque Monospaced & Variable Typeface)\n\nКодтау орталарына, терминалдарға, құжаттамаға, техникалық интерфейстерге және көпдеңгейлі редакторларға айқын ырғақ пен жоғары оқылымдылық сыйлайтын Monaspace Neon қаріпін сайттан тегін жүктеп алыңыз. Неогротеск кесілген сипатқа негізделген бұл біркеңді қаріп көршілес таңбалардың кеңістігін реттейтін текстураны теңестіру (texture healing) әдісін, бағдарламалау лигатураларын, қосымша глиф нұсқаларын және үйлесімді метрикаларды қамтиды. Қаріп Weight (200–800), Width (100–125) және Slant (0-ден -11°-қа дейін, курсив пішіндерге ауысумен) осьтері бар вариатив қаріп түрінде де, статикалық файлдар ретінде де ұсынылып, кириллица мен латиницаны, грек әліпбиін, сандарды және арнайы таңбаларды қолдайды. SIL Open Font License (OFL 1.1) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Monaspace Neon — неогротеск моноширинный и вариативный шрифт из суперсемейства Monaspace, разработанный GitHub Next совместно со студией Lettermatic, с технологией выравнивания текстуры (texture healing) и тремя вариативными осями\n\nИщете четкий, технологичный и комфортный для глаз моноширинный шрифт для редакторов кода, терминалов, технической документации, таблиц или многоуровневых интерфейсов? Скачайте Monaspace Neon — гарнитуру в духе неогротеска с метриками, согласованными с остальными шрифтами семейства, поддерживающую выравнивание плотности набора (texture healing), программистские лигатуры и альтернативные начертания знаков. Шрифт доступен в вариативном формате с осями Weight (200–800), Width (100–125) и Slant (от 0° до -11° с переходом к курсивным формам), а также в статических вариантах, охватывая кириллицу и латиницу, греческий алфавит, цифры и специальные символы. Распространяется по свободной лицензии SIL Open Font License (OFL 1.1) для личного и коммерческого использования.",
+  "descriptionEn": "Monaspace Neon — Neo-Grotesque Monospaced and Variable Typeface from the Monaspace Superfamily by GitHub Next and Lettermatic Featuring Texture Healing and Three Variable Axes\n\nBring crisp neo-grotesque rhythm, balanced glyph spacing, and dependable legibility to code editors, terminals, technical documentation, tables, and layered development tools by downloading Monaspace Neon. Built with metrics compatible across the Monaspace superfamily, it pioneers texture healing to balance monospaced spacing alongside programming ligatures and optional character variants. Available as a variable font across Weight (200–800), Width (100–125), and Slant (0° to -11° transitioning into italic forms) as well as static builds, it supports Cyrillic and Latin scripts, Greek, numerals, and special symbols. Licensed under the SIL Open Font License (OFL 1.1), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

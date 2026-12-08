@@ -1,0 +1,20 @@
+{
+  "name": "Barroba",
+  "archive": "barroba.zip",
+  "designers": [
+    "david-berlow",
+    "cristiano-sobral"
+  ],
+  "category": "sans",
+  "license": "ofl",
+  "tags": [
+    "free",
+    "variable",
+    "latin"
+  ],
+  "our": false,
+  "description": "Barroba — Кристиано Собрал (Cristiano Sobral) Barlow және Roboto Flex қаріптері негізінде әзірлеген, өткір геометриялық түйіндері мен жаңартылған таңба пішіндері бар кесілген және вариатив қаріп (Sans-Serif & Variable Typeface)\n\nВеб-интерфейстерге, қолданбаларға, тақырыптарға, жарнамалық макеттер мен заманауи бренд жобаларына айқын ырғақ пен сенімді оқылымдылық сыйлайтын Barroba қаріпін сайттан тегін жүктеп алыңыз. Barlow мен Roboto Flex гарнитураларының негізінде жетілдірілген бұл нұсқада жаңа курсив сызылымдары жасалып, дөңгеленбеген түйіндер, жабық контурлы «4», кертіксіз «7», ашық контурлы «6» және «9», құйрықты «l» мен қиғаш жанасатын «Q» құйрығы, сондай-ақ ені 586/1000 етіп өзгертілген кестелік сандар енгізілген. Қаріп Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold және Black (барлығы 18 статикалық сызылым) нұсқаларымен қатар вариатив қаріп (VF Regular және VF Italic) файлдарын қамтиды, сондай-ақ кириллица мен латиницаны, грек әліпбиін, сандарды және лигатураларды толық қолдайды. SIL Open Font License (OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Barroba — гротеск и вариативный шрифт от Кристиано Собрала (Cristiano Sobral), созданный на базе Barlow и Roboto Flex с острыми вершинами, новой курсивной ветвью и обновленными формами знаков\n\nИщете выразительный, четкий и функциональный шрифт без засечек для веб-интерфейсов, заголовков, баннеров, приложений или брендинга? Скачайте Barroba — гарнитуру, разработанную под влиянием Barlow и Roboto Flex с новым курсивом, нескругленными вершинами, закрытым контуром «4», цифрой «7» без засечек, открытыми контурами «6» и «9», хвостовым «l» и измененной шириной табличных цифр (586/1000). Семейство включает 18 статических начертаний от Thin до Black в прямом и курсивном исполнении, а также вариативные версии (VF Regular и VF Italic), поддерживая кириллицу и латиницу, греческий алфавит, цифры и лигатуры. Распространяется по свободной лицензии SIL Open Font License (OFL) для личного и коммерческого использования.",
+  "descriptionEn": "Barroba — Sans-Serif and Variable Typeface by Cristiano Sobral Developed from Barlow and Roboto Flex with Sharp Vertices, New Italics, and Refined Glyph Details\n\nBring crisp geometric clarity, flexible weight options, and dependable readability to your web interfaces, headlines, banners, apps, and brand layouts by downloading Barroba. Derived from Barlow and Roboto Flex, this adaptation introduces new italics alongside non-rounded vertices, a closed-contour ‘4’, an unserifed ‘7’, open-contour ‘6’ and ‘9’, a tailed ‘l’, a diagonally touching ‘Q’ tail, and tabular figures adjusted to a 586/1000 width. Spanning 18 static styles from Thin to Black in upright and italic alongside Variable Font builds (VF Regular and VF Italic), it supports Cyrillic and Latin scripts, Greek, numerals, and ligatures. Licensed under the SIL Open Font License (OFL), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

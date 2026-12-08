@@ -1,0 +1,24 @@
+{
+  "name": "Geist Mono",
+  "archive": "Geist_Mono.zip",
+  "designers": [
+    "andrés-briganti",
+    "mateo-zaragoza",
+    "guillermo-rauch",
+    "evil-rabbit",
+    "josé-rago",
+    "facundo-santana"
+  ],
+  "category": "monospaced",
+  "license": "ofl",
+  "tags": [
+    "latin",
+    "free",
+    "variable"
+  ],
+  "our": false,
+  "description": "Geist Mono — Vercel компаниясы әзірлеушілер мен дизайнерлерге арнап жасаған, швейцариялық дизайн дәстүрі мен дәл тең ендікті үйлестіретін біркеңді және вариатив қаріп (Monospaced & Variable Typeface)\n\nКодтау орталарына, терминалдарға, техникалық құжаттамаға, кестелер мен цифрлық интерфейстерге нақты ырғақ пен мінсіз оқылымдылық сыйлайтын Geist Mono қаріпін сайттан тегін жүктеп алыңыз. Минимализм мен жылдамдық қағидаттарына негізделген бұл біркеңді гарнитура әрбір таңбаның тұрақты енін сақтай отырып, Thin-нен Ultra Black-ке дейінгі тоғыз қалыңдықтағы тік және курсив сызылымдарды, сондай-ақ вариатив қаріп нұсқасын қамтиды. Қаріп кириллица мен латиницаны, стильдік жиынтықтарды, бағдарламалау лигатураларын, сандар мен арнайы таңбаларды толық қолдайды. SIL Open Font License (OFL 1.1) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Geist Mono — моноширинный и вариативный шрифт от Vercel для разработчиков и дизайнеров, сочетающий принципы швейцарского дизайна с высокой читаемостью кода\n\nИщете строгий, лаконичный и технологичный моноширинный шрифт для редакторов кода, терминалов, технической документации, таблиц или интерфейсов? Скачайте Geist Mono — гарнитуру с одинаковой шириной символов, созданную на основе минимализма и точности швейцарской типографики и охватывающую девять насыщенностей от Thin до Ultra Black в прямых и курсивных начертаниях, а также вариативный формат. Шрифт поддерживает кириллицу и латиницу, стилистические наборы, программистские лигатуры, цифры и специальные символы. Распространяется по свободной лицензии SIL Open Font License (OFL 1.1) для личного и коммерческого использования.",
+  "descriptionEn": "Geist Mono — Monospaced and Variable Typeface by Vercel Designed for Developers and Designers with Swiss Precision and Crisp Code Legibility\n\nBring uniform character alignment, minimalist clarity, and effortless readability to code editors, terminals, technical documentation, tables, and interfaces by downloading Geist Mono. Built around Swiss design principles of simplicity and speed, this monospaced family maintains consistent glyph widths across nine weights from Thin to Ultra Black in upright and italic styles alongside a variable font build. It supports Cyrillic and Latin scripts, stylistic sets, coding ligatures, numerals, and special symbols. Licensed under the SIL Open Font License (OFL 1.1), it is free for personal and commercial use.",
+  "addedDate": "2026-12-08"
+}

@@ -13,6 +13,12 @@
       "nameEn": "Body text"
     },
     {
+      "id": "billboard",
+      "name": "Маңдайша",
+      "nameRu": "Вывеска",
+      "nameEn": "Billboard"
+    },
+    {
       "id": "logo",
       "name": "Лого",
       "nameRu": "Логотип",
@@ -35,12 +41,6 @@
       "name": "Комикс",
       "nameRu": "Комикс",
       "nameEn": "Comic"
-    },
-    {
-      "id": "billboard",
-      "name": "Маңдайша",
-      "nameRu": "Вывеска",
-      "nameEn": "Billboard"
     }
   ]
 }

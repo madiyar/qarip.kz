@@ -65,6 +65,72 @@
       "name": "Трафарет",
       "nameRu": "Трафаретный",
       "nameEn": "Stencil"
+    },
+    {
+      "id": "geometric",
+      "name": "Геометрик",
+      "nameRu": "Geometric",
+      "nameEn": "Геометрический"
+    },
+    {
+      "id": "humanist",
+      "name": "Хуманист",
+      "nameRu": "Гуманистический",
+      "nameEn": "Humanist"
+    },
+    {
+      "id": "condensed",
+      "name": "Қысқа",
+      "nameRu": "Узкий",
+      "nameEn": "Condensed"
+    },
+    {
+      "id": "extended",
+      "name": "Кең",
+      "nameRu": "Расширенный",
+      "nameEn": "Extended"
+    },
+    {
+      "id": "wide",
+      "name": "Жалпақ",
+      "nameRu": "Широкий",
+      "nameEn": "Wide"
+    },
+    {
+      "id": "narrow",
+      "name": "Жіңішке",
+      "nameRu": "Узкий",
+      "nameEn": "Narrow"
+    },
+    {
+      "id": "rounded",
+      "name": "Жұмыр",
+      "nameRu": "Скруглённый",
+      "nameEn": "Rounded"
+    },
+    {
+      "id": "sharp",
+      "name": "Сүйір",
+      "nameRu": "Острый",
+      "nameEn": "Sharp"
+    },
+    {
+      "id": "sci-fi",
+      "name": "Фантастика",
+      "nameRu": "Научная фантастика",
+      "nameEn": "Sci-Fi"
+    },
+    {
+      "id": "small-caps",
+      "name": "Кіші бас әріп",
+      "nameRu": "Малые прописные",
+      "nameEn": "Small Caps"
+    },
+    {
+      "id": "retro",
+      "name": "Ретро",
+      "nameRu": "Ретро",
+      "nameEn": "Retro"
     }
   ]
 }

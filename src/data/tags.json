@@ -131,6 +131,18 @@
       "name": "Ретро",
       "nameRu": "Ретро",
       "nameEn": "Retro"
+    },
+    {
+      "id": "playful",
+      "name": "Ойнақы",
+      "nameRu": "Игривый",
+      "nameEn": "Playful"
+    },
+    {
+      "id": "experimental",
+      "name": "Эксперимент",
+      "nameRu": "Экспериментальный",
+      "nameEn": "Experimental"
     }
   ]
 }

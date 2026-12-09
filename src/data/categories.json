@@ -57,17 +57,17 @@
       "color": "#f97316"
     },
     {
-      "id": "handwritten",
-      "name": "Қолжазба",
+      "id": "script",
+      "name": "Жазба",
       "nameRu": "Рукописные",
-      "nameEn": "Handwritten",
-      "title": "Қолжазба қаріптер",
+      "nameEn": "Script",
+      "title": "Жазба қаріптер",
       "titleRu": "Рукописные шрифты",
-      "titleEn": "Handwritten fonts",
+      "titleEn": "Script fonts",
       "description": "Қолмен жазғандай көрінетін шрифттер: шақыру қағазына, открыткаға, комикске.",
       "descriptionRu": "Шрифты, имитирующие письмо от руки: для приглашений, открыток и комиксов.",
       "descriptionEn": "Typefaces that imitate handwriting: for invitations, cards and comics.",
-      "term": "Handwritten",
+      "term": "Script",
       "color": "#a855f7"
     },
     {

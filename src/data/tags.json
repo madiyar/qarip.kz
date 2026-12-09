@@ -19,10 +19,10 @@
       "nameEn": "Variable"
     },
     {
-      "id": "script",
-      "name": "Жазба",
+      "id": "handwriting",
+      "name": "Қолжазба",
       "nameRu": "Письмо",
-      "nameEn": "Script"
+      "nameEn": "Handwriting"
     },
     {
       "id": "pixel",

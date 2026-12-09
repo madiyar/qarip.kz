@@ -1,7 +1,10 @@
 {
   "name": "Collective Typeworks",
-  "bio": "Қаріпкер банда",
+  "bio": "Collective Typeworks — жас қаріпкерлерден құралған халықаралық команда, қаріп әзірлеу, брендинг және типографиялық шешімдермен айналысады. Команда Guidy, Lytkin, Nytra Mono, Chovek және Digitalia сияқты гарнитуралармен танымал, сондай-ақ тапсырыстық қаріптер, леттеринг пен көрнекі жобаларды орындайды. Олардың жобалары кириллица жазу жүйелерін, тарихи әліпбилер мен заманауи брендинг талаптарын қамтитын айқын типографиялық тәсілдерге негізделген.",
+  "bioRu": "Collective Typeworks — международная команда молодых шрифтовых дизайнеров, занимающаяся разработкой шрифтов, брендингом и типографическими решениями. Команда известна по гарнитурам Guidy, Lytkin, Nytra Mono, Chovek и Digitalia, а также работает над заказными шрифтами, леттерингом и визуальными проектами. Их проекты опираются на выразительную типографику с учетом задач кириллицы, исторических систем письма и современного брендинга.",
+  "bioEn": "Collective Typeworks is an international team of emerging type designers creating typefaces, branding, and typographic solutions. The team is known for typefaces such as Guidy, Lytkin, Nytra Mono, Chovek, and Digitalia alongside custom type, lettering, and visual projects. Their work pairs clear typographic craft with support for Cyrillic scripts, historical orthographies, and contemporary brand systems.",
   "links": {
+    "website": "https://collectivetype.works/",
     "telegram": "https://t.me/CollectiveTypeworks"
   }
 }

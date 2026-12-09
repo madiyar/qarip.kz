@@ -7,7 +7,7 @@
   "designers": [
     "collective-typeworks"
   ],
-  "category": "display",
+  "category": "sans",
   "license": "ofl",
   "tags": [
     "free",
@@ -16,7 +16,8 @@
   "purposes": [
     "headings",
     "logo",
-    "print"
+    "print",
+    "billboard"
   ],
   "our": false,
   "quality": 10,

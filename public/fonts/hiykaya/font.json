@@ -1,20 +1,21 @@
 {
   "name": "Hiykaya",
+  "archive": "hiykaya.zip",
   "files": [
     "Hiykaya-Regular.ttf"
   ],
-  "archive": "hiykaya.zip",
   "designers": [
     "abay-emes"
   ],
-  "category": "handwritten",
+  "category": "script",
   "license": "hiykaya",
   "tags": [
-    "latin"
+    "latin",
+    "handwritten"
   ],
   "purposes": [
     "headings",
-    "print"
+    "comic"
   ],
   "our": true,
   "quality": 7,

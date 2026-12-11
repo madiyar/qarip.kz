@@ -1,9 +1,0 @@
-{
-  "name": "George Williams",
-  "bio": "Джордж Уильямс (George Williams) — бағдарламалық жасақтама әзірлеушісі және қаріп технологияларының маманы, ашық бастапқы коды бар FontForge (бұрынғы PfaEdit) контурлық қаріп редакторының бастапқы авторы. 2000 жылдан бастап дамыған бұл құрал PostScript, TrueType, OpenType, UFO және SVG пішімдеріндегі қаріптерді жасауға, өңдеуге және түрлендіруге мүмкіндік беріп, әлем бойынша көптеген ашық қаріп жобаларының негізіне айналды. Ол сондай-ақ ашық лицензиямен таралатын бірқатар эксперименттік және тарихи ревивал қаріптерін ұсынған.",
-  "bioRu": "Джордж Уильямс (George Williams) — разработчик программного обеспечения и специалист по шрифтовым технологиям, первоначальный автор свободного редактора контурных шрифтов FontForge (ранее PfaEdit). Развиваемый с 2000 года инструмент для создания, редактирования и конвертации шрифтов в форматах PostScript, TrueType, OpenType, UFO и SVG стал основой для множества открытых шрифтовых проектов по всему миру. Он также выпустил ряд открытых экспериментальных шрифтов и исторических возрождений.",
-  "bioEn": "George Williams is a software developer and font technologist best known as the original author of FontForge (formerly PfaEdit), the free and open-source outline font editor. Begun in 2000, FontForge enabled designers worldwide to create, edit, and convert PostScript, TrueType, OpenType, UFO, and SVG fonts, powering numerous open-source typeface projects. He has also released several open-licensed experimental typefaces and historical revivals.",
-  "links": {
-    "website": "https://fontforge.org/en-US/"
-  }
-}

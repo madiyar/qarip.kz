@@ -1,5 +1,6 @@
 {
   "name": "Arimo",
+  "archive": "Arimo.zip",
   "files": [
     "Arimo-Bold.ttf",
     "Arimo-BoldItalic.ttf",
@@ -12,7 +13,6 @@
     "Arimo-SemiBoldItalic.ttf",
     "Arimo-VariableFont_wght.ttf"
   ],
-  "archive": "Arimo.zip",
   "designers": [
     "steve-matteson"
   ],
@@ -26,12 +26,15 @@
   "purposes": [
     "headings",
     "body",
-    "logo"
+    "logo",
+    "print",
+    "screen",
+    "billboard"
   ],
   "our": false,
   "quality": 8,
-  "description": "Arimo was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Arial™. Arimo offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-  "descriptionRu": "Arimo was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Arial™. Arimo offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-  "descriptionEn": "Arimo was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Arial™. Arimo offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
+  "description": "Arimo — Стив Мәттсон (Steve Matteson) істеген, экранда айқын оқылатын және құжаттардың беттелуін сақтайтын метрикалық үйлесімді кесілген қаріп (Metrically Compatible Sans Serif Typeface)\n\nВеб-беттерге, кеңсе құжаттарына, интерфейс элементтеріне, мақалаларға, кестелер мен ұзақ мәтіндерге сенімді оқылымдылық пен тұрақты ырғақ сыйлайтын Arimo қаріпін сайттан тегін жүктеп алыңыз. Әртүрлі платформалар арасында құжаттардың жол бөлінуі мен метрикасын өзгертпей сақтауға арналған бұл кесілген қаріп таза пішіндері мен жақсартылған экрандық оқылымдылығымен ерекшеленеді. Гарнитура Regular, Italic, Bold және Bold Italic сызылымдарын (сондай-ақ кеңейтілген қалыңдықтар мен вариатив қаріп мүмкіндіктерін) қамтиды, кириллица мен латиницаны, басқа жазу жүйелерін, сандарды және тыныс белгілерін қолдайды. SIL Open Font License (SIL OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Arimo — метрически совместимый гротеск от Стива Мэттсона (Steve Matteson) с четкой экранной читаемостью и сохранением верстки документов между платформами\n\nИщете строгий, читаемый и надежный шрифт для веб-страниц, документов, интерфейсов, статей, таблиц или повседневного набора текста? Скачайте Arimo — гарнитуру с выверенными ширинами знаков, которая позволяет переносить документы между системами без сбоя верстки и сочетает нейтральный рисунок с хорошей читаемостью на экране. Семейство включает начертания Regular, Italic, Bold и Bold Italic (а также дополнительные ступени насыщенности и вариативные возможности), поддерживая кириллицу и латиницу, другие письменности, цифры и знаки препинания. Распространяется по свободной лицензии SIL Open Font License (SIL OFL) для личного и коммерческого использования.",
+  "descriptionEn": "Arimo — Metrically Compatible Sans Serif Typeface by Steve Matteson Built for Clear Screen Legibility and Cross-Platform Document Portability\n\nBring clean readability, steady rhythm, and reliable layout preservation to websites, documents, user interfaces, articles, tables, and everyday copy by downloading Arimo. Engineered for width compatibility so documents reflow consistently across platforms, this sans serif combines straightforward letterforms with refined on-screen clarity. Spanning Regular, Italic, Bold, and Bold Italic (alongside additional weights and variable capabilities), it supports Cyrillic and Latin scripts, additional writing systems, numerals, and punctuation. Licensed under the SIL Open Font License (SIL OFL), it is free for personal and commercial use.",
   "addedDate": "2026-10-07"
 }

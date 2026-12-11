@@ -143,6 +143,12 @@
       "name": "Эксперимент",
       "nameRu": "Экспериментальный",
       "nameEn": "Experimental"
+    },
+    {
+      "id": "all-caps",
+      "name": "Тек бас әріп",
+      "nameRu": "Только прописные",
+      "nameEn": "All Caps"
     }
   ]
 }

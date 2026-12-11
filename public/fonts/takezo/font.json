@@ -15,19 +15,24 @@
     "abay-emes",
     "namik-mardakhaev"
   ],
-  "category": "handwritten",
+  "category": "script",
   "license": "ofl",
   "tags": [
     "free",
-    "latin"
+    "latin",
+    "handwritten",
+    "all-caps"
   ],
   "purposes": [
-    "print",
     "body",
-    "headings"
+    "headings",
+    "comic"
   ],
   "our": true,
   "quality": 7,
+  "description": "Takezo — Abay Emes және Намик Мардахаев (Namik Mardakhaev) Sochinyala қаріпі негізінде істеген, комикс пен манга рухындағы қолжазба қаріп (Handwritten Comic Typeface)\n\nКомикстерге, мангаға, сөйлеу бұлттарына, иллюстрацияларға, постерлерге, цифрлық өнер мен шығармашылық жобаларға жанды ырғақ пен табиғи сипат сыйлайтын Takezo қаріпін сайттан тегін жүктеп алыңыз. Намик Мардахаевтың Sochinyala гарнитурасының модификациясы ретінде жасалған бұл қолжазба қаріп еркін штрихтары, достық пластикасы және баяндауға лайық айқын пішіндері арқылы мәтінге әсерлілік береді. Гарнитура әртүрлі нұсқалар мен сызылымдарды (соның ішінде еңкейтілген нұсқаларын) қамтиды, кириллица мен латиницаны, сандарды және тыныс белгілерін қолдайды. SIL Open Font License (SIL OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Takezo — рукописный комикс-шрифт от дизайнеров Abay Emes и Намика Мардахаева (Namik Mardakhaev), созданный на базе гарнитуры Sochinyala с живым ритмом леттеринга\n\nИщете выразительный, легкий и характерный шрифт для комиксов, манги, реплик в баблах, иллюстраций, постеров или творческих проектов? Скачайте Takezo — модификацию шрифта Sochinyala от Намика Мардахаева, которая сочетает непринужденную пластику ручного штриха, дружелюбный характер и динамику живого повествования. Семейство включает несколько вариантов и начертаний (в том числе наклонные версии), поддерживая кириллицу и латиницу, цифры и знаки препинания. Распространяется по свободной лицензии SIL Open Font License (SIL OFL) для личного и коммерческого использования.",
+  "descriptionEn": "Takezo — Handwritten Comic Typeface by Abay Emes and Namik Mardakhaev Adapted from Sochinyala with Lively Lettering Rhythm\n\nBring natural storytelling energy, expressive hand-drawn strokes, and approachable character to comics, manga, speech bubbles, illustrations, posters, digital art, and creative projects by downloading Takezo. Developed as a modification of Namik Mardakhaev's Sochinyala typeface, it pairs relaxed hand-lettered forms with lively visual rhythm suited to dialogue and bold accents. Spanning multiple variants and styles (including tilted versions), it supports Cyrillic and Latin scripts, numerals, and punctuation. Licensed under the SIL Open Font License (SIL OFL), it is free for personal and commercial use.",
   "primaryStyle": "Regular",
   "addedDate": "2026-10-10"
 }

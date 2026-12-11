@@ -1,5 +1,6 @@
 {
   "name": "QR Comic Beta",
+  "archive": "QR Comic Beta.zip",
   "files": [
     "QRComicBeta.otf"
   ],
@@ -10,14 +11,19 @@
   "license": "ofl",
   "tags": [
     "free",
-    "latin"
+    "latin",
+    "handwritten",
+    "all-caps"
   ],
   "purposes": [
     "headings",
     "print",
-    "body"
+    "comic"
   ],
   "our": true,
   "quality": 6,
+  "description": "QR Comic Beta — Abay Emes (QR Type) істеген, заманауи ықшамдық пен ретро-көңіл күйді үйлестіретін ойнақы қолжазба комикс-қаріп (Hand-Drawn Comic Typeface)\n\nКомикстерге, анимацияға, балалар жобаларына, постерлерге, стикерлерге, тақырыптар мен креативті макеттерге жандылық пен жеңіл оқылымдылық сыйлайтын QR Comic Beta қаріпін сайттан тегін жүктеп алыңыз. Классикалық комикс-леттеринг рухында жасалған бұл қолжазба қаріп еркін штрихтары, достық ырғағы және оқиға баяндауға лайық айқын пішіндері арқылы мәтінге серпін береді. Гарнитура Regular сызылымында ұсынылып, кириллица мен латиницаны, сандарды және тыныс белгілерін қолдайды. SIL Open Font License (SIL OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "QR Comic Beta — живой рукописный комикс-шрифт от дизайнера Abay Emes (QR Type), сочетающий современную легкость с ретро-характером\n\nИщете выразительный, легкий и игривый рукописный шрифт для комиксов, анимации, детских проектов, постеров, стикеров или ярких заголовков? Скачайте QR Comic Beta — гарнитуру в духе комикс-леттеринга, которая объединяет непринужденную пластику ручного штриха, дружелюбную форму и динамику живого повествования. Шрифт представлен в начертании Regular и поддерживает кириллицу и латиницу, цифры и знаки препинания. Распространяется по свободной лицензии SIL Open Font License (SIL OFL) для личного и коммерческого использования.",
+  "descriptionEn": "QR Comic Beta — Lively Hand-Drawn Comic Typeface by Abay Emes (QR Type) Blending Modern Simplicity with Retro Charm\n\nBring expressive energy, friendly character, and effortless readability to comics, animation, children's projects, posters, stickers, and bold titles by downloading QR Comic Beta. Rooted in comic lettering traditions, this handwritten typeface pairs relaxed brush-like strokes with an upbeat, storytelling flow. Available in Regular, it supports Cyrillic and Latin scripts, numerals, and punctuation. Licensed under the SIL Open Font License (SIL OFL), it is free for personal and commercial use.",
   "addedDate": "2025-02-15"
 }

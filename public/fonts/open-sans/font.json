@@ -1,5 +1,6 @@
 {
   "name": "Open Sans",
+  "archive": "Open_Sans.zip",
   "files": [
     "OpenSans-Bold.ttf",
     "OpenSans-BoldItalic.ttf",
@@ -40,7 +41,6 @@
     "OpenSans_SemiCondensed-SemiBold.ttf",
     "OpenSans_SemiCondensed-SemiBoldItalic.ttf"
   ],
-  "archive": "Open_Sans.zip",
   "designers": [
     "steve-matteson"
   ],
@@ -49,17 +49,21 @@
   "tags": [
     "free",
     "latin",
-    "variable"
+    "variable",
+    "humanist"
   ],
   "purposes": [
     "body",
     "screen",
-    "headings"
+    "headings",
+    "print",
+    "billboard",
+    "logo"
   ],
   "our": false,
   "quality": 10,
-  "description": "Udещше",
-  "descriptionRu": "Jdадла",
-  "descriptionEn": "Djалелпа",
+  "description": "Open Sans — Стив Мэттсон (Steve Matteson) істеген, ашық контрформалары мен бейтарап әрі жылы пластикасы бар гуманистік кесілген қаріп (Humanist Sans Serif Typeface)\n\nВеб-интерфейстерге, мобильді қосымшаларға, мақалаларға, ұзақ мәтіндерге, баспа басылымдары мен брендингке айқын оқылымдылық пен теңгерімді ырғақ сыйлайтын Open Sans қаріпін сайттан тегін жүктеп алыңыз. Ашық пішіндері мен байсалды бейтараптығы арқылы экранда да, қағазда да анық оқылатын бұл гуманистік кесілген қаріп әртүрлі қалыңдықтағы сызылымдарды, курсив нұсқаларын және вариатив қаріп мүмкіндіктерін қамтиды, сондай-ақ кириллица мен латиницаны, сандарды және тыныс белгілерін қолдайды. SIL Open Font License (SIL OFL) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Open Sans — гуманистический гротеск от Стива Мэттсона (Steve Matteson) с открытыми формами, дружелюбным характером и высокой читаемостью\n\nИщете нейтральный, выразительный и надежный шрифт для интерфейсов, сайтов, приложений, статей, длинных текстов или айдентики? Скачайте Open Sans — гуманистическую гарнитуру с открытыми контурами и уравновешенным ритмом, которая одинаково хорошо читается в крупном и мелком размере. Семейство включает широкий набор насыщенностей и курсивов, а также вариативные возможности, поддерживая кириллицу и латиницу, цифры и знаки препинания. Распространяется по свободной лицензии SIL Open Font License (SIL OFL) для личного и коммерческого использования.",
+  "descriptionEn": "Open Sans — Humanist Sans Serif Typeface by Steve Matteson Featuring Open Forms, Friendly Neutrality, and Clear Legibility\n\nBring clean readability, balanced rhythm, and approachable clarity to user interfaces, websites, apps, articles, body copy, and brand systems by downloading Open Sans. Designed with open letterforms and a neutral yet friendly presence, it performs reliably across screens and print at both display and small sizes. Spanning multiple weights and matching italics alongside variable font support, it supports Cyrillic and Latin scripts, numerals, and punctuation. Licensed under the SIL Open Font License (SIL OFL), it is free for personal and commercial use.",
   "addedDate": "2026-10-06"
 }

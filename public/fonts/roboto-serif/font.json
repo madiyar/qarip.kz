@@ -1,0 +1,25 @@
+{
+  "name": "Roboto Serif",
+  "archive": "Roboto_Serif.zip",
+  "designers": [
+    "greg-gazdowicz",
+    "commercial-type"
+  ],
+  "category": "serif",
+  "license": "ofl",
+  "tags": [
+    "free",
+    "latin",
+    "variable"
+  ],
+  "purposes": [
+    "body",
+    "print",
+    "screen"
+  ],
+  "our": false,
+  "description": "Roboto Serif — Грег Газдович (Greg Gazdowicz) Commercial Type студиясымен бірге істеген, кез келген кегльде жайлы оқуға арналған вариатив кертілген қаріп (Variable Serif Typeface)\n\nҰзақ мәтіндерге, кітаптарға, журналдарға, веб-беттерге, интерфейс бөлшектері мен тақырыптарға әртүрлі форматта жайлы оқылымдылық пен икемді ырғақ сыйлайтын Roboto Serif қаріпін сайттан тегін жүктеп алыңыз. Экрандағы оқылымдылықты ескере отырып жасалған бұл вариатив кертілген қаріп қалыңдық (Weight), ен (Width), оптикалық өлшем (Optical Size) және градация (Grade) осьтерін қамтиды, сондықтан жол бөлінуін өзгертпей контраст пен қанықтықты дәл реттеуге мүмкіндік береді. Гарнитура тура және курсив нұсқаларын, көптеген сызылымдарды және вариатив қаріп мүмкіндіктерін қамтиды, сондай-ақ кириллица мен латиницаны, басқа жазу жүйелерін, сандарды және арнайы таңбаларды қолдайды. SIL Open Font License (OFL 1.1) лицензиясы бойынша жеке және коммерциялық мақсатта қолдануға тегін.",
+  "descriptionRu": "Roboto Serif — вариативная антиква от Грега Газдовича (Greg Gazdowicz) и студии Commercial Type, созданная для комфортного чтения в любом размере и формате\n\nИщете выразительный, гибкий и комфортный для глаз шрифт для длинных текстов, книг, журналов, веб-страниц, элементов интерфейса или заголовков? Скачайте Roboto Serif — вариативную гарнитуру с осями насыщенности (Weight), ширины (Width), оптического размера (Optical Size) и градации (Grade), которая позволяет точно настраивать плотность и контраст без сдвига переносов строк. Семейство включает прямые и курсивные начертания, широкий набор насыщенностей и вариативные возможности, поддерживая кириллицу и латиницу, другие письменности, цифры и специальные символы. Распространяется по свободной лицензии SIL Open Font License (OFL 1.1) для личного и коммерческого использования.",
+  "descriptionEn": "Roboto Serif — Variable Serif Typeface by Greg Gazdowicz and Commercial Type Built for Frictionless Reading Across Sizes and Formats\n\nBring comfortable reading flow, adaptable tone, and clear legibility to long-form copy, books, magazines, websites, UI details, and headlines by downloading Roboto Serif. Engineered with variable axes for weight, width, optical size, and grade, it lets you fine-tune density and contrast across sizes and media without altering line breaks. Spanning roman and italic styles with rich weights and full variable capabilities, it supports Cyrillic and Latin scripts, additional writing systems, numerals, and special symbols. Licensed under the SIL Open Font License (OFL 1.1), it is free for personal and commercial use.",
+  "addedDate": "2026-12-12"
+}

@@ -1,13 +1,13 @@
 {
   "name": "Beyne",
+  "archive": "beyne.zip",
   "files": [
     "Beyne-Regular.otf"
   ],
-  "archive": "beyne.zip",
   "designers": [
     "abay-emes"
   ],
-  "category": "handwritten",
+  "category": "script",
   "license": "personal",
   "tags": [
     "latin"
@@ -17,8 +17,9 @@
   ],
   "our": true,
   "quality": 5,
-  "description": "Beyne — жеке мақсатқа тегін көрнекі қаріп.",
-  "descriptionRu": "Beyne — акцидентный шрифт с казахскими буквами, бесплатный для личного использования.",
+  "description": "Beyne — Abay Emes істеген, комикстер мен қолмен салынған иллюстрациялар рухындағы батыл штрихтары бар қолжазба көрнекі қаріп (Hand-Drawn Comic Display Typeface)\n\nКомикстерге, постерлерге, балалар кітаптарына, ашықхаттарға, шақыру билеттеріне, мерч пен креативті брендингке жанды ырғақ пен ойнақы мінез сыйлайтын Beyne қаріпін сайттан жүктеп алыңыз. Қолмен салынған еркін пішіндерге негізделген бұл көрнекі қаріп қою штрихтары, дөңгеленген контурлары және табиғи «тегіс емес» пластикасы арқылы мәтінге достық әрі әсерлі сипат береді. 244 глифтен тұратын гарнитура бір негізгі Regular сызылымында ұсынылып, кириллица мен латиницаны, сандарды және тыныс белгілерін қолдайды. Авторлық лицензиясы бойынша жеке мақсатта тегін қолдануға арналған (коммерциялық мақсатта қолдану үшін автордан рұқсат немесе лицензия талап етіледі).",
+  "descriptionRu": "Beyne — динамичный рукописный комикс-шрифт от дизайнера Abay Emes с выразительными штрихами, округлыми формами и живым характером\n\nИщете смелый, игривый и запоминающийся акцидентный шрифт для комиксов, постеров, детских книг, открыток, приглашений или яркого брендинга? Скачайте Beyne — гарнитуру в духе комикс-леттеринга с плотными штрихами, скругленными контурами и легкой естественной «неровностью», которая добавляет надписям живости и индивидуальности. Насчитывая 244 глифа, шрифт представлен в одном начертании Regular и поддерживает кириллицу и латиницу, цифры и знаки препинания. Распространяется бесплатно для личного использования (для коммерческих проектов требуется согласование или лицензия от автора).",
+  "descriptionEn": "Beyne — Dynamic Hand-Drawn Comic Display Typeface by Abay Emes Featuring Bold Strokes, Rounded Forms, and Playful Energy\n\nBring lively character, bold hand-drawn rhythm, and playful charm to comic books, posters, children's books, greeting cards, invitations, and creative branding by downloading Beyne. Crafted with thick strokes, rounded terminals, and subtle organic irregularities, its letterforms jump off the page with a friendly, expressive presence. Containing 244 glyphs in a single Regular weight, it supports Cyrillic and Latin scripts, numerals, and punctuation. Free for personal use (commercial projects require a license or permission from the designer).",
   "purchaseUrl": "mailto:abayemes@gmail.com?subject=Beyne",
   "addedDate": "2024-03-31"
 }

@@ -1,13 +1,13 @@
 {
   "name": "Balpaq",
+  "archive": "balpaq.zip",
   "files": [
     "Balpaq.ttf"
   ],
-  "archive": "balpaq.zip",
   "designers": [
     "abay-emes"
   ],
-  "category": "handwritten",
+  "category": "script",
   "license": "ofl",
   "tags": [
     "free",
